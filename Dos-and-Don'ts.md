@@ -15,10 +15,10 @@ Don't:
 
 ### Camera
 Do:
-fixed screen
+* fixed screen
 
 Don't:
-rotating 360
+* rotating 360
 
 ### Theme
 Do:
