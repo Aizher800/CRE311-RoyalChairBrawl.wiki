@@ -1,0 +1,37 @@
+## Labels
+Labels should be utilised to help with things such as prioritisation of bug fixing. Along with the default labels already available, the following have been added:
+* Priority: Low
+* Priority: Med
+* Priority: High
+* Status: Testme (this is for a bug that has been solved, but needs reviewing by another dev before being finalised)
+* Status: Assigned (someone is working on this bug)
+
+The following is the template to use when submitting an Issue.
+## Template
+
+**Describe the bug**
+
+A clear and concise description of what the bug is.
+
+**Version**
+- In which version/build of the game did this happen?
+(your builds should be somehow labelled - possibly just exe name)
+
+**To Reproduce**
+Steps to reproduce the behaviour:
+1. Go to '...'
+2. Click on '....'
+3. Scroll down to '....'
+4. See error
+
+**Expected behaviour**
+A clear and concise description of what you expected to happen.
+
+**Screenshots**
+If applicable, add screenshots to help explain your problem.
+
+**Desktop System (please complete the following information):**
+- OS: [e.g. Windows10, Windows8.1, MacOSX]
+
+**Additional context**
+Add any other context about the problem here.
