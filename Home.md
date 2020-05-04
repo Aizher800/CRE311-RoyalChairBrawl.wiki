@@ -7,3 +7,4 @@ Welcome to the CRE311-RoyalChairBrawl wiki!
 * [Photoshop Export Settings](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Photoshop-Export-Settings)
 * [Unity Checklist](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Unity-Checklist)
 * [Colour Palettes](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Colour-Palettes)
+* [Issue Tracking](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Issue-Tracking)
