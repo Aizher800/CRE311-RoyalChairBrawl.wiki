@@ -1,18 +1,38 @@
-## Pre-test Checklist
+## Pre-Test Checklist
 I'm assuming we're using the think-aloud protocol, a script and screen sharing for playtesters. I'll update this as we get closer - Erin.
 
-1. Ensure the participant/playtester has read and signed the consent form.
-2. Set up screen-share & make sure both yourself and the participant can use it effectively.
-3. Grab a paper/pen to record their thoughts with & any bugs they encounter.
-4. Follow the script below.
+1. Read the playtest rules.
+2. Ensure the participant/playtester has read and signed the consent form.
+3. Set up screen-share & make sure both yourself and the participant can use it effectively.
+4. Grab a paper/pen to record their thoughts with & any bugs they encounter.
+5. Follow the script.
 
 Once testing is complete, see [Issue Tracking](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Issue-Tracking) for how to submit bugs.
 
-## Script
-```
-xx
-```
+## Playtest Rules
 
+## Script
+
+> Welcome, and thank you for offering to participate.
+>
+> We will be testing the game, not your skills. Any difficulties you face while playing the game will help us improve the design. 
+>
+> I would like you to talk out loud throughout the game about what you are thinking, and any questions you may have. I will not be able to answer your questions, I just want to know what they are. I am here to observe. 
+>
+> I will not be stepping in to help as I need to see where problems exist with the 
+> game and how you may go about solving them.
+>
+Give them the playtest rules.
+
+Tell them to start the application.
+>
+> Please begin playing when you are ready.
+>
+Take notes on their thoughts/questions.
+> 	
+> Do you have any further thoughts or feedback?
+>
+> Thank you for your time and feedback. Myself and the other devs of Team Smash Chair appreciate it very much.
 
 ## Other
 Possibility to include Design Doc Assignment requirements here;
