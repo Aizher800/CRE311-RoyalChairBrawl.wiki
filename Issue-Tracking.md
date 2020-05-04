@@ -6,8 +6,8 @@ Labels should be utilised to help with things such as prioritisation of bug fixi
 * _Status: Testme_ (this is for a bug that has been solved, but needs reviewing by another dev before being finalised)
 * _Status: Assigned_ (someone is working on this bug)
 
-The following is the template to use when submitting an issue.
 ## Template
+The following is the template to use when submitting an issue.
 ```
 **Describe the bug**
 
