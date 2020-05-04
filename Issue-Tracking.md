@@ -1,4 +1,6 @@
 ## Submission Checklist
+See [Test Procedures](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Test-Procedures) for how to appropriately test for bugs.
+
 Possibility to include Design Doc Assignment requirements here;
 ```
 •  Any checklists or guides your team needs for asset creation / workflow 
