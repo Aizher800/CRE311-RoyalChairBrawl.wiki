@@ -15,7 +15,7 @@ Once testing is complete, see [Issue Tracking](https://github.com/Aizher800/CRE3
 2. Stick to the script provided to keep the process controlled & reliable.
 3. Remind the participant to speak out loud if they fall silent for a couple of minutes.
 4. Do not interrupt them in a train of thought or problem-solving.
-5. No leading questions.
+5. Avoid leading questions.
 
 ### For participant
 
