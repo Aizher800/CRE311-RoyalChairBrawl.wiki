@@ -22,13 +22,13 @@ Once testing is complete, see [Issue Tracking](https://github.com/Aizher800/CRE3
 > I will not be stepping in to help as I need to see where problems exist with the 
 > game and how you may go about solving them.
 >
-Give them the playtest rules.
+Give them the **playtest rules**.
 
-Tell them to start the application.
+Tell them to **start the application**.
 >
 > Please begin playing when you are ready.
 >
-Take notes on their thoughts/questions.
+**Take notes** on their thoughts/questions.
 > 	
 > Do you have any further thoughts or feedback?
 >
