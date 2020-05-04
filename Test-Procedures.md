@@ -15,15 +15,18 @@ Once testing is complete, see [Issue Tracking](https://github.com/Aizher800/CRE3
 2. Stick to the script provided to keep the process controlled & reliable.
 3. Remind the participant to speak out loud if they fall silent for a couple of minutes.
 4. Do not interrupt them in a train of thought or problem-solving.
+5. No leading questions.
+
 ### For participant
 
 ## Script
 
 > Welcome, and thank you for offering to participate.
 >
+Briefly **describe the game**.
 > We will be testing the game, not your skills. Any difficulties you face while playing the game will help us improve the design. 
 >
-> I would like you to talk out loud throughout the game about what you are thinking, and any questions you may have. I will not be able to answer your questions, I just want to know what they are. I am here to observe. 
+> As you are playing through the game, please speak out loud about what you're thinking, and any questions you may have. I will not be able to answer your questions, I just want to know what they are. I am here to observe. 
 >
 > I will not be stepping in to help as I need to see where problems exist with the game and how you may go about solving them.
 >
@@ -49,6 +52,7 @@ These are some aspects of the game you can take into account when writing notes 
 * Any loopholes or feature abuse
 * Length of the game
 * Player engagement
+* Player's likes & dislikes
 
 Inspo from [here](https://imgur.com/a/ALwuy).
 ## Other
