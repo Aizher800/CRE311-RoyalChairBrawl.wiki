@@ -43,8 +43,8 @@ Script inspo from:
 [Fullerton, Swain, & Hoffman](https://flylib.com/books/en/2.489.1.63/1/), [Gibson](http://www-personal.umich.edu/~bazald/b/eecs-494/projects/3/Ledbetter%20Playtest%20Script.pdf), [Nevarez](http://dnevarez.blogspot.com/2013/10/writing-playtest-script.html), [Spring](https://github.blairmacintyre.me/site-archive/cs4455f13/files/2013/08/Playtesting.pdf).
 
 ## Note-taking Guide
-Try to take into account the following aspects of the game and how the participant interacts with them:
-* UI interaction
+These are some aspects of the game you can take into account when writing notes during the playtest:
+* UI
 * Gameplay balance
 * Any loopholes or feature abuse
 * Length of the game
