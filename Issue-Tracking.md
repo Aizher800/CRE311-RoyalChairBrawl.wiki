@@ -1,12 +1,12 @@
 ## Labels
 Labels should be utilised to help with things such as prioritisation of bug fixing. Along with the default labels already available, the following have been added:
-* Priority: Low
-* Priority: Med
-* Priority: High
-* Status: Testme (this is for a bug that has been solved, but needs reviewing by another dev before being finalised)
-* Status: Assigned (someone is working on this bug)
+* _Priority: Low_
+* _Priority: Med_
+* _Priority: High_
+* _Status: Testme_ (this is for a bug that has been solved, but needs reviewing by another dev before being finalised)
+* _Status: Assigned_ (someone is working on this bug)
 
-The following is the template to use when submitting an Issue.
+The following is the template to use when submitting an issue.
 ## Template
 
 **Describe the bug**
