@@ -2,10 +2,10 @@
 I'm assuming we're using the think-aloud protocol, a script and screen sharing for playtesters. I'll update this as we get closer - Erin.
 
 1. Read the playtest rules.
-2. Ensure the participant/playtester has read and signed the consent form.
+2. Ensure the participant/playtester has understood and signed the consent form.
 3. Set up screen-share & make sure both yourself and the participant can use it effectively.
 4. Grab a paper/pen to record their thoughts with & any bugs they encounter.
-5. Follow the script.
+5. Have the script up to follow.
 
 Once testing is complete, see [Issue Tracking](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Issue-Tracking) for how to submit bugs.
 
