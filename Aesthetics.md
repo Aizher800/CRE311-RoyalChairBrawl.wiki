@@ -1,4 +1,14 @@
-Moodboards and style guide
+
+### Moodboards and style guide
+
+The world is set in a battle arena, where many different fighters come for a brawl. The characters that were created are the depictions of the game's Theme. The audience will play a fun and casual game, with a character playable of their choice that they find the most appealing.
+
+
+### Character Moodboard
+![](https://imgur.com/rDnorEh)
+
+
+### Other
 
 Possibility to include Design Doc Assignment requirements here;
 ```
