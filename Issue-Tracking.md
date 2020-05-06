@@ -1,5 +1,13 @@
-## Submission Checklist
-See [Test Procedures](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Test-Procedures) for how to appropriately test for bugs.
+## Checklist
+### Submission
+1. Ensure you followed the correct [Test Procedures](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Test-Procedures) for playtesting.
+1. Use the template provided.
+1. Apply the appropriate labels.
+### Resolving
+1. Assign the bug the role _Status: Assigned_ to show you're working on it.
+1. Leave updates of your progress in the comment section.
+1. Once resolved, assign the _Status: Testme_ role, and wait for your solution to be reviewed by another team member
+1. Close issue.
 
 Possibility to include Design Doc Assignment requirements here;
 ```
