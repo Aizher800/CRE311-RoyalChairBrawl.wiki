@@ -3,8 +3,10 @@ The world is set in a battle arena, where many different fighters come for a bra
 
 ### Character Moodboard
 
+![](https://i.imgur.com/rDnorEh.png)
+
 * Contrasts other characters (different backgrounds, skills)
-![](https://imgur.com/rDnorEh)
+
 
 ### Style Guide
 
