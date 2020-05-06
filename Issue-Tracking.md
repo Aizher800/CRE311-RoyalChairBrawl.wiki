@@ -6,7 +6,7 @@
 ### Resolving
 1. Assign the bug the role _Status: Assigned_ to show you're working on it.
 1. Leave updates of your progress in the comment section.
-1. Once resolved, assign the _Status: Testme_ role, and wait for your solution to be reviewed by another team member
+1. Once resolved, assign the _Status: Testme_ role, and wait for your solution to be reviewed by another team member.
 1. Close issue.
 
 Possibility to include Design Doc Assignment requirements here;
