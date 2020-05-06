@@ -3,6 +3,8 @@
 1. Ensure you followed the correct [Test Procedures](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Test-Procedures) for playtesting.
 1. Use the template provided.
 1. Apply the appropriate labels.
+
+See an example [here](https://github.com/Aizher800/CRE311-RoyalChairBrawl/issues/3).
 ### Resolving
 1. Assign the bug the role _Status: Assigned_ to show you're working on it.
 1. Leave updates of your progress in the comment section.
