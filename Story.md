@@ -13,4 +13,5 @@ Why would they want to keep playing this game for more than 5 minutes? (500 word
 ![Screenshot (337)](https://user-images.githubusercontent.com/60612224/81184020-782fc980-8fe2-11ea-8a52-1aab4da05439.png)
 ![seal](![Screenshot (337)](https://user-images.githubusercontent.com/60612224/81184020-782fc980-8fe2-11ea-8a52-1aab4da05439.png))
 
-![](https://imgur.com/rDnorEh)
+![Moodboards](https://user-images.githubusercontent.com/60612224/81184711-4ec36d80-8fe3-11ea-938c-8b6dad33ad8d.png)
+![](![Moodboards](https://user-images.githubusercontent.com/60612224/81184711-4ec36d80-8fe3-11ea-938c-8b6dad33ad8d.png))
