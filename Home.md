@@ -2,6 +2,8 @@ Welcome to the CRE311-RoyalChairBrawl wiki!
 * [Story](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Story)
 * [Aesthetics](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Aesthetics)
 * [Game Design](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Game-Design)
+    - [Dos and Don'ts](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Dos-and-Don'ts)
+    - [Asset List](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Asset-List)
 * [User Experience](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/User-Experience)
 * [Naming Standards](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Naming-Standards)
 * [Coding Standards](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Coding-Standards)
