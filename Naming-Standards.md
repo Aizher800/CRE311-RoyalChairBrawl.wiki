@@ -1,3 +1,32 @@
+## Asset Naming
+When naming a file please use the following standards:
+1. File name of: **_what is it_title_version_**. 
+
+> For example; 
+>
+> prop_barrel_v1 = a prop of a barrel in its first version.
+>
+> char_monkeyking_v4 = a character model of the monkey king in its fourth version.
+
+2. All in **lowercase**.
+3. Use **underscores** to separate sections.
+4. Use the **abbreviation guide** below for the _what is it_ part.
+
+## Abbreviation Guide
+**char_** = character models
+
+**prop_** = props
+
+**weap_** = weapon models
+
+...
+
+Add to this list when creating new abbreviations, so that others can follow suit.
+## Script Naming Standards
+TBD further. Use the above asset naming checklist.
+
+***
+
 Possibility to include Design Doc Assignment requirements here;
 ```
 •  Any checklists or guides your team needs for asset creation / workflow 
