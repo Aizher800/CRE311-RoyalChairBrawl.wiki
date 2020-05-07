@@ -26,7 +26,9 @@ When naming a file please use the following standards:
 3. Use **underscores** to separate sections.
 4. Use the **abbreviation guide** below for the _what is it_ part.
 
-## Abbreviation Guide
+### Abbreviation Guide
+Add to this list when creating new abbreviations, so that others can follow suit.
+
 **char_** = character models
 
 **prop_** = props
@@ -35,7 +37,7 @@ When naming a file please use the following standards:
 
 ...
 
-Add to this list when creating new abbreviations, so that others can follow suit.
+
 ## Script Naming Standards
 TBD further. Use the above asset naming checklist.
 When naming scripts in please use the following standards:
@@ -49,7 +51,16 @@ When naming scripts in please use the following standards:
 
 2. All in **sentence case**.
 3. Use **underscores** to separate sections.
-4. Use the **system guide** below for the _system_ part.
+4. Use the **abbreviation guide** below for the _system_ part.
+
+### Abbreviation Guide
+Add to this list when creating new abbreviations, so that others can follow suit.
+
+**SLS** = Save Load System
+
+...
+
+
 ***
 
 Possibility to include Design Doc Assignment requirements here;
