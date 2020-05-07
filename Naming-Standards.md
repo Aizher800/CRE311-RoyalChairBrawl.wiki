@@ -24,7 +24,18 @@ When naming a file please use the following standards:
 Add to this list when creating new abbreviations, so that others can follow suit.
 ## Script Naming Standards
 TBD further. Use the above asset naming checklist.
+When naming scripts in please use the following standards:
+1. File name of: **_author_title_** and **_author_system_title_** when required.
 
+> For example; 
+>
+> Matt_SLS_Serializer = Matt created the script for the serializer of the Save Load System.
+>
+> ... = ...
+
+2. All in **sentence case**.
+3. Use **underscores** to separate sections.
+4. Use the **system guide** below for the _system_ part.
 ***
 
 Possibility to include Design Doc Assignment requirements here;
