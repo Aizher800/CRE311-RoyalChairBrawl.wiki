@@ -10,7 +10,7 @@ These options are:
 
 
 **_IMPORTANT NOTE:_**
-_For the prototype version, there will be one option available which is Co-Op player versus player. However, with one game mode, two characters and one environment are the only things that are available._
+_For the prototype version, there will be one option available which is Co-Op. However, there will only be one game mode, two characters and one environment that will be available._
 
 
 ## Training
