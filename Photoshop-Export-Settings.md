@@ -23,7 +23,7 @@ On photoshop, follow these instructions. Go to:
 1. File
 2. Save As
 
-Save the file on the correct repository. If it belongs to the Art repository, then do so [here](https://artssvn.murdoch.edu.au:443/studentgit/RoyalChairBrawlArt.git).
+Save the file on the correct repository. If it belongs to the Art repository, then please place it there. If you haven't joined the Art Repository yet, do so [here](https://artssvn.murdoch.edu.au:443/studentgit/RoyalChairBrawlArt.git).
 
 
 ## Directions to export as JPG or PNG
@@ -38,7 +38,7 @@ Leave other settings as is.
 
 Press Export, name the file appropriately as explained in the [Naming Standards](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Naming-Standards) page.
 
-Save the file on the correct repository. If it belongs to the Art repository, then do so [here](https://artssvn.murdoch.edu.au:443/studentgit/RoyalChairBrawlArt.git).
+Save the file on the correct repository. If it belongs to the Art repository, then please place it there. If you haven't joined the Art Repository yet, do so [here](https://artssvn.murdoch.edu.au:443/studentgit/RoyalChairBrawlArt.git).
 
 ### _**IMPORTANT NOTE**_
 
