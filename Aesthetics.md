@@ -11,6 +11,12 @@ The characters that were chosen were based on:
 * Character that contrasts each other (different backgrounds, skills, style)
 * The target audience (what the audience would play for a casual 1v1 game)
 
+### Environment Moodboard
+
+![Imgur](https://i.imgur.com/rsB9RVU.png)
+
+The chosen environment is the red forest, which fits the theme and the chosen characters.
+
 ### Style Guide
 
 
