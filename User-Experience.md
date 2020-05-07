@@ -1,4 +1,4 @@
-Royal Chair Brawl's user experience is the type of game where it starts off without a campaign or story mode. We want it so that players can simply pick up and play the game. On the initial menu, the player can choose upon 3 options to start from. 
+Royal Chair Brawl's user experience is the type of game where it starts without a campaign or story mode. We want it so that players can simply pick up and play the game. On the initial menu, the player can choose upon three options to start from. 
 
 These options are:
 
@@ -10,12 +10,12 @@ These options are:
 
 
 **_IMPORTANT NOTE:_**
-_For the prototype version, there will be 1 option available which is Co-Op player versus player. However with 1 game mode, 2 characters and 1 environment the only thing that is available._
+_For the prototype version, there will be one option available which is Co-Op player versus player. However, with one game mode, two characters and one environment are the only things that are available._
 
 
 ## Training
 
-There are players who would prefer to understand the mechanics first. That is where the Training option, as the name implies, jumps in. The player can start the game without a game-mode to choose from and play on their own time, introducing the game mechanics and game characters in a less stressful scenario as there are no enemies that will obstruct your learning space. There will be a bar provided where the player may choose to add or remove assets in their scene, such as training dummy, item and basic enemy AI spawning. The player, AI and training dummy cannot die in this scene.
+Some players would prefer to understand the mechanics first. That is where the Training option, as the name implies, jumps in. The player can start the game without a game-mode to choose from and play on their own time, introducing the game mechanics and game characters in a less stressful scenario as there are no enemies that will obstruct your learning space. There will be a bar provided where the player may choose to add or remove assets in their scene, such as training dummy, item and basic enemy AI spawning. The player, AI and training dummy cannot die in this scene.
 
 The first 5-minute user experience will possibly look like this if Training was chosen:
 
@@ -46,7 +46,7 @@ The first 5-minute user experience will possibly look like this if Single/Co-Op 
 1. Pick Game Mode.
 
 ### 2nd minute
-1. Character Selection. (Missing players will be filled by AIs, depends on the Game Mode selected.)
+1. Character Selection. (AIs will fill missing players, depends on the Game Mode selected.)
 
 ### 3rd minute
 1. Environment selection.
