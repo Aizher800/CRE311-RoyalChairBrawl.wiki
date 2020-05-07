@@ -8,6 +8,7 @@ On photoshop, follow these instructions. Go to:
 2. Save As
 
 Name the file appropriately as explained in the [Naming Standards](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Naming-Standards) page.
+
 Save the file on the correct repository. If it belongs to the Art repository, then please place it there. If you haven't joined the Art Repository yet, do so [here](https://artssvn.murdoch.edu.au:443/studentgit/RoyalChairBrawlArt.git).
 
 ### Why PSD?
@@ -29,7 +30,7 @@ On photoshop, follow these instructions. Go to:
 Change the format under File Settings located on the right to JPG (non-transparency) or PNG (transparency).
 Leave other settings as is.
 
-Press Export, name the file appropriately as explained in the [Naming Standards](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Naming-Standards) page.
+Click Export, then name the file appropriately as explained in the [Naming Standards](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Naming-Standards) page.
 
 Save the file on the correct repository. If it belongs to the Art repository, then please place it there. If you haven't joined the Art Repository yet, do so [here](https://artssvn.murdoch.edu.au:443/studentgit/RoyalChairBrawlArt.git).
 
