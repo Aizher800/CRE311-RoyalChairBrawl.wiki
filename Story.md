@@ -10,6 +10,8 @@ Team Smash Chair presents.
 
 ### ROYAL CHAIR BRAWL!
 
+***
+
 Possibility to include Design Doc Assignment requirements here;
 ```
 •  High level, keyword-driven goals for the component in question i.e the UI should be 
