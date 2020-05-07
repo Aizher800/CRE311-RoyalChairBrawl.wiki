@@ -15,7 +15,7 @@ The characters that were chosen were based on:
 
 ### Environment Moodboard
 
-The chosen environment is the red forest, which fits the theme and the chosen characters.
+The chosen environment is the red forest (or, as Brock calls it, the Akai Forest), which fits the theme and the chosen characters.
 
 ![Imgur](https://i.imgur.com/rsB9RVU.png)
 
