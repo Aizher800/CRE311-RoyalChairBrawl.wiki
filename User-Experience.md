@@ -9,6 +9,11 @@ These options are:
 **•	Co-Op**
 
 
+**_IMPORTANT NOTE_**
+
+_For the prototype version, there will be 1 game mode available which is Co-Op player verses player. However with 1 game mode, 2 characters and 1 environment available._
+
+
 ## Training
 
 There are players who would prefer to understand the mechanics first. That is where the Training option, as the name implies, jumps in. The player can start the game without a game-mode to choose from and play on their own time, introducing the game mechanics and game characters in a less stressful scenario as there are no enemies that will obstruct your learning space. There will be a bar provided where the player may choose to add or remove assets in their scene, such as training dummy, item and basic enemy AI spawning. The player, AI and training dummy cannot die in this scene.
@@ -55,4 +60,8 @@ Player(s) will at this point started the game within 3-5 minutes, depending on h
 ## Other
 Possibility to include Design Doc Assignment requirements here;
 
-```A description of the ‘first 5-minute’ experience that the user is expected to have. How do they navigate the initial menus? How long until they start playing the game? How are they introduced to game mechanics and game characters?  Why would they want to keep playing this game for more than 5 minutes? (500 words)```
+```
+A description of the ‘first 5-minute’ experience that the user is expected to have. How do they navigate the initial 
+menus? How long until they start playing the game? How are they introduced to game mechanics and game characters?  Why 
+would they want to keep playing this game for more than 5 minutes? (500 words)
+```
