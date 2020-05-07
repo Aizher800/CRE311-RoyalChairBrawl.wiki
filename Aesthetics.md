@@ -23,10 +23,9 @@ The chosen environment is the red forest, which fits the theme and the chosen ch
 
 ### Style Guide
 
-
+* 3D characters in a 2D environment, both in stylized form but less saturated, instead of a realistic approach.
 * Characters should have their own exclusive features that make them stand out from other characters so that players can identify them better. 
 * Consistent style should be used so that the characters and background don't seem out of place on the same screen. 
-* Stylized but less saturated, instead of a realistic approach. 
 * Appealing for a teenage to young adult audience. In other words, create a fun, action-packed atmosphere for the audience to enjoy. 
 
 ### Other
@@ -34,6 +33,5 @@ The chosen environment is the red forest, which fits the theme and the chosen ch
 Possibility to include Design Doc Assignment requirements here;
 ```
 •  High level, keyword-driven goals for the component in question i.e the UI should be 
-'minimal' or the world should be 'colourful' or the car movement should feel 'fast and 
-smooth'. These keywords will be used later when assessing the final version of the game.
+'minimal' or the world should be 'colourful' or the car movement should feel 'fast and smooth'. These keywords will be used later when assessing the final version of the game.
 ```
