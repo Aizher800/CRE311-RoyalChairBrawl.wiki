@@ -9,9 +9,8 @@ These options are:
 **•	Co-Op**
 
 
-**_IMPORTANT NOTE_**
-
-_For the prototype version, there will be 1 game mode available which is Co-Op player verses player. However with 1 game mode, 2 characters and 1 environment available._
+**_IMPORTANT NOTE:_**
+_For the prototype version, there will be 1 option available which is Co-Op player versus player. However with 1 game mode, 2 characters and 1 environment the only thing that is available._
 
 
 ## Training
@@ -55,13 +54,3 @@ The first 5-minute user experience will possibly look like this if Single/Co-Op 
 
 ### End State
 Player(s) will at this point started the game within 3-5 minutes, depending on how long it takes for them to select their characters, environment and game-mode.
-
-
-## Other
-Possibility to include Design Doc Assignment requirements here;
-
-```
-A description of the ‘first 5-minute’ experience that the user is expected to have. How do they navigate the initial 
-menus? How long until they start playing the game? How are they introduced to game mechanics and game characters?  Why 
-would they want to keep playing this game for more than 5 minutes? (500 words)
-```
