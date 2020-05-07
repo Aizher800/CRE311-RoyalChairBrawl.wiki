@@ -1,3 +1,17 @@
+## Concept Naming
+These standards are for files created for concept art.
+1. File name of: **_firstname_concept_title_**.
+
+> For example; 
+>
+> aisha_concept_monkeyking = Aisha's concept art of monkey king.
+>
+> matt_concept_forest = Matt's concept art of a forest.
+
+2. All in **lowercase**.
+3. Use **underscores** to separate sections.
+
+
 ## Asset Naming
 When naming a file please use the following standards:
 1. File name of: **_what is it_title_version_**. 
