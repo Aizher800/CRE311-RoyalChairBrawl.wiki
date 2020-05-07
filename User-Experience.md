@@ -47,7 +47,7 @@ The first 5-minute user experience will possibly look like this if Single/Co-Op 
 2. Game Start
 
 ### End State
-Player(s) will at this point started the game within 3-5 minutes, depending on how long it takes for them to choose their characters.
+Player(s) will at this point started the game within 3-5 minutes, depending on how long it takes for them to select their characters, environment and game-mode.
 
 
 ## Other
