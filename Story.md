@@ -1,3 +1,15 @@
+Two fighters. 
+
+One chair. 
+
+Who will claim their seat of victory in this multiplayer brawl game, where the goal of the game is fighting over the last chair in the room?
+
+Play as the only characters we have made so far, as each character has their unique fighting style, based on their characteristics and theme that was decided by a ragtag team of young independent misfits.
+
+Team Smash Chair presents.
+
+### ROYAL CHAIR BRAWL!
+
 Possibility to include Design Doc Assignment requirements here;
 ```
 •  High level, keyword-driven goals for the component in question i.e the UI should be 
