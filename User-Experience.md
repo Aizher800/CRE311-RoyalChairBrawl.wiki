@@ -25,7 +25,7 @@ The first 5-minute user experience will possibly look like this if Training was 
 2. _(If the player picked tutorial)_ Controller tutorial pops up. Shows what keys or button does what, on either a keyboard or controller.
 
 ### 3rd minute
-1. The player leans the controls and mechanics.
+1. The player learns the controls and mechanics.
 2. _(If the player picked tutorial)_ Pop-ups will appear overtime to explain what skills the character has. It also explains what the skills do. 
 
 ### End State
