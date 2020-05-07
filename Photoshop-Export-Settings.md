@@ -1,4 +1,4 @@
-There are 2 photoshop exports that will be required. The original PSD file and a JPG/PNG file.
+There are 2 photoshop exports are required. The original PSD file and a JPG/PNG file.
 
 
 ## Directions to export as PSD
