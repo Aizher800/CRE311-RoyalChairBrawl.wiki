@@ -22,4 +22,4 @@ When coding, try to follow four basic principles for object-oriented programming
 Source article: https://medium.com/@cancerian0684/what-are-four-basic-principles-of-object-oriented-programming-645af8b43727
 
 
-**THERE'S ALSO THE SOLID PRINCIPLES TOO, YOU CAN READ THOSE HERE:** https://en.wikipedia.org/wiki/SOLID
+**THERE'S ALSO THE "SOLID" PRINCIPLES TOO, YOU CAN READ THOSE HERE:** https://en.wikipedia.org/wiki/SOLID
