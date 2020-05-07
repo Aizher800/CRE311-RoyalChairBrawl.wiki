@@ -18,6 +18,7 @@ Each character has their own unique light, heavy and super attack. Light is -2hp
 
 ## Level Design
 2D environment, with 3D platforms. Player characters are also 3D.
+
 there are a total of 4 platforms, the first platform is the ground level, its as wide as the arena so that the player will not be able to fall off it.
 above this platform are three smaller platforms that players are able to jump to.
 
