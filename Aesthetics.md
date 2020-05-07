@@ -3,19 +3,23 @@ The world is set in a battle arena, where diverse fighters come for a brawl. The
 
 ### Character Moodboard
 
-![](https://i.imgur.com/rDnorEh.png)
-
 From the list of characters, 2 were officially chosen for the 1v1 Brawl prototype: Monkey King and the Plague Doctor.
 The characters that were chosen were based on:
 
 * Character that contrasts each other (different backgrounds, skills, style)
 * The target audience (what the audience would play for a casual 1v1 game)
 
+![](https://i.imgur.com/rDnorEh.png)
+
+
+
 ### Environment Moodboard
+
+The chosen environment is the red forest, which fits the theme and the chosen characters.
 
 ![Imgur](https://i.imgur.com/rsB9RVU.png)
 
-The chosen environment is the red forest, which fits the theme and the chosen characters.
+
 
 ### Style Guide
 
