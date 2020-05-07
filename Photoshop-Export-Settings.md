@@ -14,7 +14,7 @@ PNG is great when it comes to having a background with multiple layers for a mor
 
 ### Why JPG?
 
-JPG is mainly good for the fact that the file is compressed by a bit compared to PNG, to create more space in the repository. It's usually perfect for concept art, texture or anything that doesn't require transparent backgrounds or layers.
+JPG is mainly good for the fact that the file is compressed by a bit compared to PNG. It's usually perfect for concept art, texture or anything that doesn't require transparent backgrounds or layers.
 
 
 ## Directions to export as PSD
