@@ -7,15 +7,4 @@ Placed on the platforms are small 2D planes with a texture depicting a tuft of g
 ## Export formats 
 3D models are to be exported as FBX files
 
-check animation box on export settings when exporting animations. 
-
-
-
-## Other 
-Possibility to include Design Doc Assignment requirements here;
-```
-•  Any checklists or guides your team needs for asset creation / workflow 
-(for instance colour palette reference, modelling style guide, 
-Maya->Unity export checklist with which options to tick during export process, 
-UI guidelines, etc etc)  
-```
+check the animation box on export settings when exporting animations. 
