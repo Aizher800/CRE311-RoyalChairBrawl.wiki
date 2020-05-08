@@ -14,6 +14,7 @@ The characters that we chose for the prototype is based on:
 ## Environment Moodboard
 
 The chosen environment is the red forest (or, as Brock calls it, the Akai Forest), which fits the theme and the selected characters.
+The red forest features vibrant red colored trees and grass, white rock platforms and distant looming mountains.
 
 ![Imgur](https://i.imgur.com/rsB9RVU.png)
 
