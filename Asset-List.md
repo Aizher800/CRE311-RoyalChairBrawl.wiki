@@ -48,3 +48,10 @@ The unique characters have individual animations and design.
 **Imgs:** character textures - normal, diffuse, alpha (x2), weapon textures - normal, diffuse, alpha (x2)...
 
 **Animations:** idle L/R (x2), walk L/R (x2), jump L/R (x2)...
+
+***
+**Contributors:** Erin
+
+**Summary Contributors:** Team Smash Chair
+
+**Reviewed by:** Matt - 08/05/2020
