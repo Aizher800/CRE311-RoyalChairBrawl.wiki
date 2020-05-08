@@ -10,7 +10,19 @@ This is a subpage of the [Game Design](https://github.com/Aizher800/CRE311-Royal
 
 ### Plague Doctor
 
+**Light Attack -**
+
+**Heavy Attack -**
+
+**Super Attack -**
+
 ### Monkey King
+
+**Light Attack -**
+
+**Heavy Attack -**
+
+**Super Attack -**
 
 ## Others
 ```
