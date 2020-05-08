@@ -43,11 +43,11 @@ There are a couple of simple power-ups that will be available:
 
 ### Plague Doctor
 
-**Light Attack -**
+**Light Attack - Fast strike fencing style**
 
-**Heavy Attack -**
+**Heavy Attack - Overhead strike like a hammer**
 
-**Super Attack -**
+**Super Attack - Swing charge attack like a golf club**
 
 #### Plague Doctor Abilities:
   - Cane Hop
@@ -56,11 +56,11 @@ There are a couple of simple power-ups that will be available:
 
 ### Monkey King
 
-**Light Attack -**
+**Light Attack - Fast stabbing strike**
 
-**Heavy Attack -**
+**Heavy Attack - Sweeping strike**
 
-**Super Attack -**
+**Super Attack - Overhead charge attack**
 
 #### Monkey King Abilities:
   - Pole Leap
