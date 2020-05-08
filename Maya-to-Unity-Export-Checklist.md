@@ -59,3 +59,6 @@ On Maya, go to:
 ![](https://imgur.com/YPZbeSR.png)
 
 Not too important, but it's something worth noting.
+
+
+### combine your model into one object.
