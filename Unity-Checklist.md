@@ -4,6 +4,7 @@ The following files should always be in your working copy of the project. They s
 * Animations - 
 * Materials - 
 * Resources - 
+* Scenes - 
 
 Please be aware of what files you're committing each time you push to master. Binary files, like images for example, can quickly inflate the size of the project. Text files, such as code, are less of a worry because they are smaller.
 
