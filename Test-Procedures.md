@@ -55,11 +55,3 @@ These are some aspects of the game you can take into account when writing notes 
 * Player's likes & dislikes
 
 Inspo from [here](https://imgur.com/a/ALwuy).
-## Other
-Possibility to include Design Doc Assignment requirements here;
-```
-•  Any checklists or guides your team needs for asset creation / workflow 
-(for instance colour palette reference, modelling style guide, 
-Maya->Unity export checklist with which options to tick during export process, 
-UI guidelines, etc etc)  
-```
