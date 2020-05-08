@@ -50,7 +50,6 @@ There are a couple of simple power-ups that will be available:
 **Super Attack - Swing charge attack like a golf club**
 
 #### Plague Doctor Abilities:
-  - Cane Hop
   - Plague Cloud
   - Stun Spices
 
@@ -63,7 +62,6 @@ There are a couple of simple power-ups that will be available:
 **Super Attack - Overhead charge attack**
 
 #### Monkey King Abilities:
-  - Pole Leap
   - Magic Clone 
   - Stun Storm
 
