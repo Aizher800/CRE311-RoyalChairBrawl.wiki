@@ -47,7 +47,7 @@ There are a couple of simple power-ups that will be available:
 
 **Heavy Attack -** Overhead strike like a hammer
 
-**Super Ability -** Plague Cloud
+**Super Ability -** Plague Cloud. Summons an AoE (Area of Effect) cloud around the Plague Doctor. Anyone who touches it will be damaged -2HP overtime for 5 seconds. Cloud Disappears when a character is affected.
 
 
 
