@@ -19,7 +19,7 @@ No big deal, work with the other merger to correct the clashing lines of code.
 
 **Binary files**
 
-One image will have to be replaced by the other, work with the team to decide which should stay
+One image will have to be replaced by the other, work with the team to decide which should stay.
 
 ## Environmental Layout 
 ### Background 
@@ -33,8 +33,6 @@ In front of that is the 3D platform, three platform variations with one being th
 Placed sporadically on the platforms are small 2D planes with a texture depicting a tuft of grass. 
 
 ## Export Formats 
-3D models are to be exported as FBX files.
-
-be sure to "delete by type, history"
-
-Check the animation box on export settings when exporting animations. when exporting animations export just the rig.  
+1. 3D models are to be exported as FBX files.
+1. Be sure to "delete by type, history".
+1. Check the animation box on export settings when exporting animations. when exporting animations export just the rig.  
