@@ -29,7 +29,7 @@ The player has 100 hp and two lives. Once they lose all hp, they die and wait un
 
 **A** - Jump 
 
-**LT & RT ** - Super Ability
+**LT & RT** - Super Ability
 
 
 ## Player Behaviour
