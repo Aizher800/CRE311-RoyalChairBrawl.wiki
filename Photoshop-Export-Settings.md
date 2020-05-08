@@ -44,3 +44,8 @@ JPG is mainly useful for the fact that the file is compressed by a bit compared 
 ### _**IMPORTANT NOTE**_
 
 **Make sure also to create a copy of these files for backup. Will possibly be handy if one file becomes corrupted and the others aren't.**
+
+***
+**Contributors:** Aisha
+
+**Reviewed by:** Aisha - 08/05/2020
