@@ -23,7 +23,7 @@ Having the original file open for other collaborators and yourself can help in m
 On photoshop, follow these instructions. Go to:
 1. File
 2. Export
-3. Export As...
+3. Export As
 
 Change the format under File Settings located on the right to JPG (non-transparency) or PNG (transparency).
 Leave other settings as is.
@@ -43,4 +43,4 @@ JPG is mainly useful for the fact that the file is compressed by a bit compared 
 
 ### _**IMPORTANT NOTE**_
 
-**Make sure also to create a copy of these files for backup. Will possibly be handy if one file is corrupted and the others aren't.**
+**Make sure also to create a copy of these files for backup. Will possibly be handy if one file becomes corrupted and the others aren't.**
