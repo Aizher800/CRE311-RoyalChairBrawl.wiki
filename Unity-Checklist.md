@@ -8,18 +8,19 @@ The following files should always be in your working copy of the project. They s
 
 Check [Naming Standards](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Naming-Standards) for some extra guidance with files.
 
+## Github Guidelines
 Please be aware of what files you're committing each time you push to master. Binary files, like images for example, can quickly inflate the size of the project. Text files, such as code, are less of a worry because they are smaller.
+1. Work on **separate scenes**
+1. Don't work on the same binary file as other team members
+1. Don't duplicate another member's changes
+1. Don't use the revert commit feature
 
-## Conflict Resolution
+### Conflict Resolution
 Sometimes conflicts occur when trying to push your commits or merge branches. According to file type, these should work as solutions.
 
-**Text files**
+**Text files:** No big deal, work with the other merger to correct the clashing lines of code.
 
-No big deal, work with the other merger to correct the clashing lines of code.
-
-**Binary files**
-
-One image will have to be replaced by the other, work with the team to decide which should stay.
+**Binary files:** One image will have to be replaced by the other, work with the team to decide which should stay.
 
 ## Environmental Layout 
 ### Background 
