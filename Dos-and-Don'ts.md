@@ -1,5 +1,5 @@
-## Dos and Don'ts
-This is a subpage of the [Game Design](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Game-Design) page.
+Dos and Don'ts is a subpage of the [Game Design](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Game-Design) page.
+
 ### Artstyle
 Do: 
 * low poly
@@ -25,7 +25,7 @@ Don't:
 Do:
 * environment & theme match - characters can change up
 * teenage to young adult
-* action packed
+* action-packed
 * pop
 * bold colour
 * wacky & fun
@@ -38,9 +38,9 @@ Don't:
 
 ### Gameplay
 Do:
-* reaction physics/mechanic - knock back etc, when they get hit the player is wounded
-* character specific talents
-* consumables/power ups
+* reaction physics/mechanic - knockback etc, when they get hit the player is wounded
+* character-specific talents
+* consumables/power-ups
 * one basic attack
 * defence mechanic - dodging
 * combat deaths
