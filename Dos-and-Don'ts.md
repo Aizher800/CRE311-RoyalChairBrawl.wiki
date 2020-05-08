@@ -49,3 +49,10 @@ Don't:
 * no character levelling
 * inconsistent jumping abilities - level design limits, accessibility
 * deaths like super smash - environmental deaths
+
+***
+**Contributors:** Erin
+
+**Content Contributors:** Team Smash Chair
+
+**Reviewed by:** Erin - 08/05/2020
