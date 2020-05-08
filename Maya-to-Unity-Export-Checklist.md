@@ -58,9 +58,9 @@ On Maya, go to:
 
 ![](https://imgur.com/YPZbeSR.png)
 
-Not too important, but it's something worth noting.
+Not too important, but it's worth doing as it reduces some lag, due to deleting history information that is probably not required anymore.
 
 
-### combine your model into one object.
-If your model is composed of multiple objects it is best to combine them into one before exporting (idk, use your better judgement).
-make sure what your exporting is just the one object.
+### Combine your model into one object.
+If your model is composed of multiple objects, it is best to combine them into one before exporting (idk, use your better judgement).
+Make sure what your exporting is just the one object.
