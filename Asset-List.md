@@ -21,7 +21,7 @@ The UI will include the main and pause menu screen, plus any others that are lin
 **Imgs:** menu backgrounds, buttons, game title/banner (if not using text) ...
 
 ### Game Items
-The game items included in 
+Power-ups are game items present in this project. They give the player a boost in speed (+ two other possible power-ups) for a limited time. Once expired or used, they will respawn according to a timer.
 
 **Scripts:** player attack, spawn timer, power-up traits (?)...
 
