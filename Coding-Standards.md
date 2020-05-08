@@ -18,7 +18,10 @@ You can "inherit" from classes, classes that derive from its parents can reuse c
 ### Polymorphism
 Code that works on the big parent class should work on the subclasses as well.
 
-
-
 ### Solid Principles
 Additionally, try to follow [Solid Principles](https://en.wikipedia.org/wiki/SOLID).
+
+***
+**Contributors:** Matt
+
+**Reviewed by:** Matt - 08/05/2020
