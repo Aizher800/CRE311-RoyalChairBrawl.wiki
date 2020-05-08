@@ -8,7 +8,7 @@ There are two. The first being, whoever sits in a chair the longest overall wins
 The player has 100 hp and two lives. Once they lose all hp, they die and wait until respawned. They also lose a life. Once all lives are gone, they lose and must wait until the end of the match.
 
 ## Player Movement & Controls
-
+### Keyboard
 **A  -** Left
 
 **D  -** Right
@@ -20,6 +20,7 @@ The player has 100 hp and two lives. Once they lose all hp, they die and wait un
 **E  -** Heavy Attack
  
 **R  -** Super Ability
+### Controller
 
 ## Player Behaviour
 Each character has a unique light attack, heavy attack and super ability. Light is -2hp, heavy is -5hp and super. Super's damage depends on the character's ability as it could vary. 
