@@ -21,6 +21,11 @@ The player has 100 hp and two lives. Once they lose all hp, they die and wait un
  
 **R  -** Super Ability
 ### Controller
+**Left toggle** - Movement
+**x** - light attack
+**y** - heavy attack
+**triggers** - super ability
+
 
 ## Player Behaviour
 Each character has a unique light attack, heavy attack and super ability. Light is -2hp, heavy is -5hp and super. Super's damage depends on the character's ability as it could vary. 
