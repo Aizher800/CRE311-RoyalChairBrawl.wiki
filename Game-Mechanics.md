@@ -1,0 +1,1 @@
+This is a subpage of the [Game Design](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Game-Design) page.
