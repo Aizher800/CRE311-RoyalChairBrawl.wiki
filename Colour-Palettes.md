@@ -6,3 +6,8 @@ Unfortunately, we currently only have the colour palettes for are arena environm
 
 ## Doc (Plague Doctor) ##
 ![Smash chair Doc colour palette 2](https://user-images.githubusercontent.com/64783346/81369754-d9ac8100-9125-11ea-917a-6a34a3f5d6ba.png)
+
+***
+**Contributors:** Hamish
+
+**Reviewed by:** Aisha - 08/05/2020
