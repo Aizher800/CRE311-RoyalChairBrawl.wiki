@@ -1,6 +1,17 @@
-## Things to consider
+## Things to Consider First
 
-There is one thing which must be known before we decide to export. Please consider that once it has been exported, you will most likely find that the object is probably very tiny, almost naked to Unity's eye if you haven't changed the settings properly in Maya.
+### Be sure to delete history before exporting.
+On Maya, go to:
+
+1. Edit
+2. Delete by Type
+3. History
+
+![](https://imgur.com/YPZbeSR.png)
+
+### Change unit from Centimeter to Meter
+
+There is one thing which must be known before we decide to export on Maya. Please consider that once it has been exported, you will most likely find that the object is probably very tiny, almost naked to Unity's eye if you haven't changed the settings properly in Maya.
 
 This is what I mean:
 ![](https://i.imgur.com/j6DkGob.png)
@@ -19,12 +30,27 @@ The yellow highlight is what normally happens when you export the FBX without ch
 
 ![](https://imgur.com/mfs9KGF.png)
 
-If you've started making something already and forgot this step, you can change it still first. Then make a new cube, which will be 1mx1mx1m after the settings change, will help you reference how big the model you made should be.
+If you've started making something already and forgot this step, you can change it still first. Then make a new cube, which will be 1mx1mx1m after the settings change. It will help you reference how big the model you made should be.
+
+**_Brock, this is important. Imagine Matt beating you up every time you don't do this. You'd be dead, Brock. You'd be dead._**
+
+## Directions to export as FBX on Maya
+
+On Maya, go to:
+
+1. File
+2. Export All or Export Selection (Export All is everything on the scene, or Export Selection to export things that are currently selected. Make sure you haven't missed any selections.)
+3. Change Files of type to FBX export
+
+
+
+Name the file appropriately, as explained in the [Naming Standards](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Naming-Standards) page.
+
+Save the file as FBX, then put it on the correct repository. If it belongs to the Art repository, then please place it there. If you haven't joined the Art Repository yet, do so [here](https://artssvn.murdoch.edu.au:443/studentgit/RoyalChairBrawlArt.git).
+
 
 
 ## Export Formats 
-3D models are to be exported as FBX files.
 
-be sure to "delete by type, history"
 
 Check the animation box on export settings when exporting animations. when exporting animations export just the rig.  
