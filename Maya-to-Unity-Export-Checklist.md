@@ -62,3 +62,4 @@ Not too important, but it's something worth noting.
 
 
 ### combine your model into one object.
+if your model is composed of multiple objects it is best to combine them into one before exporting.
