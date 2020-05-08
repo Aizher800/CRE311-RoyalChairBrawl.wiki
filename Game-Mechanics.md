@@ -10,15 +10,18 @@ The player has 100 hp and two lives. Once they lose all hp, they die and wait un
 ## Player Movement
 
 ## Player Behaviour
-Each character has their own unique light, heavy and super attack. Light is -2hp, heavy is -5hp and super is -10hp. There are a couple of simple power-ups available (eg. speed boost).
-
+Each character has their own unique light, heavy and super attack. Light is -2hp, heavy is -5hp and super is -10hp. 
 ## UI Behaviour
 
 ## In-Game Interactable Items
 
 ### Chair
+The chair can be used as an interactable to throw players on the seat off of it, and possibly using it as a throwable item to deal some damage onto players.
 
-### Power-Ups
+### Power-Ups 
+There are a couple of simple power-ups that will be available:
+   - Speed Boost
+
 
 ## Character Attacks and Abilities
 
