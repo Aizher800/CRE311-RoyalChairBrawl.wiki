@@ -48,6 +48,8 @@ Name the file appropriately, as explained in the [Naming Standards](https://gith
 
 Save the file as FBX, then put it on the correct repository. If it belongs to the Art repository, then please place it there. If you haven't joined the Art Repository yet, do so [here](https://artssvn.murdoch.edu.au:443/studentgit/RoyalChairBrawlArt.git).
 
+recommended to delete history, go edit, delete by type, history. 
+
 
 
 ## Export Formats 
