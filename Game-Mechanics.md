@@ -35,6 +35,8 @@ The chair can be used as an interactable to throw players on the seat off of it,
 ### Power-Ups 
 There are a couple of simple power-ups that will be available:
    - Speed Boost
+   - Strength Boost
+   - Resistance Boost 
 
 
 ## Character Attacks and Abilities
@@ -47,6 +49,11 @@ There are a couple of simple power-ups that will be available:
 
 **Super Attack -**
 
+#### Plague Doctor Abilities:
+  - Cane Hop
+  - Plague Cloud
+  - Stun Spices
+
 ### Monkey King
 
 **Light Attack -**
@@ -54,6 +61,11 @@ There are a couple of simple power-ups that will be available:
 **Heavy Attack -**
 
 **Super Attack -**
+
+#### Monkey King Abilities:
+  - Pole Leap
+  - Magic Clone 
+  - Stun Storm
 
 ## Others
 ```
