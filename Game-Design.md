@@ -23,4 +23,6 @@ A list of all the assets present in the project is available on the subpage [Ass
 ***
 **Contributors:** Brock & Erin
 
+**Content Contributors:** Team Smash Chair
+
 **Reviewed by:** Hamish - 08/05/2020
