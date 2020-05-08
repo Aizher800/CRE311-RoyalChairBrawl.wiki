@@ -41,7 +41,9 @@ The unique characters have individual animations and design.
 
 **Scripts:** animation...
 
-**3D Models:** characters (x2), character weapons (x2), rigging...
+**3D Models:** characters (x2), character weapons (x2), 
+
+**rigging:** use the HumanIK rig
 
 **Imgs:** character textures - normal, diffuse, alpha (x2), weapon textures - normal, diffuse, alpha (x2)...
 
