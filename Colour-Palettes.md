@@ -1,5 +1,5 @@
 Here are the colour palettes that are currently being used for are characters and environment.
-Unfortunately, we currently on have the colour palettes for are arena environment and for one of our characters.
+Unfortunately, we currently only have the colour palettes for are arena environment and for one of our characters.
 
 ## Red Forest (Akai Forest) ##
 ![Smash chair Arena colour palette](https://user-images.githubusercontent.com/64783346/81369732-c7cade00-9125-11ea-830c-9a609af0c12c.png)
