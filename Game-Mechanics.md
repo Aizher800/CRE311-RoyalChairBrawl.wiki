@@ -11,7 +11,9 @@ The player has 100 hp and two lives. Once they lose all hp, they die and wait un
 
 ## Player Behaviour
 Each character has their own unique light, heavy and super attack. Light is -2hp, heavy is -5hp and super is -10hp. 
+
 ## UI Behaviour
+Each character will have a health bar shown at the bottom of the screen, helping players indicate the health points which the character has in real-time. The number of lives shown would also be near the health bar. Either a name or an avatar picture of the character will also be shown, to clearly indicate who's health bar it belongs to.
 
 ## In-Game Interactable Items
 
