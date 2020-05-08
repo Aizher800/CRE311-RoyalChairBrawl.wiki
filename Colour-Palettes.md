@@ -10,4 +10,6 @@ Unfortunately, we currently only have the colour palettes for are arena environm
 ***
 **Contributors:** Hamish
 
+**Palette Contributors**: Aisha, Brock & Hamish
+
 **Reviewed by:** Aisha - 08/05/2020
