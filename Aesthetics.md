@@ -28,3 +28,9 @@ The red forest features vibrant red colored trees and grass, white rock platform
 * Character attacks and abilities should not stray away too far from their characteristics.
 * Consistent style should be used so that the characters and background don't seem out of place on the same screen. 
 * Appealing for a teenage to young adult audience. In other words, create a fun, action-packed atmosphere for the audience to enjoy. 
+
+***
+**Contributors:** Aisha & Hamish
+
+**Reviewed by:** Aisha - 08/05/2020
+
