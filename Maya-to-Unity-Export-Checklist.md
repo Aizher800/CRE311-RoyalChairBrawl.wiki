@@ -47,7 +47,7 @@ Lastly, make sure also to uncheck Cameras, Lights and Audio as shown above.
 Export the file onto the correct repository. If it belongs to the Art repository, then please place it there. If you haven't joined the Art Repository yet, do so [here](https://artssvn.murdoch.edu.au:443/studentgit/RoyalChairBrawlArt.git).
 
 
-### Pro Tip
+## Pro Tip
 
 ### Delete history before exporting.
 On Maya, go to:
