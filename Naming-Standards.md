@@ -33,11 +33,12 @@ Add to this list when creating new abbreviations, so that others can follow suit
 
 **prop_** = props
 
-**weap_** = weapon models
+**wep_** = weapon models
 
-**map_** = scenes/levels
+**map_** = scenes/level names
 
 **ent_** = any non-player controlled ai that isn't a character
+
 ...
 
 
