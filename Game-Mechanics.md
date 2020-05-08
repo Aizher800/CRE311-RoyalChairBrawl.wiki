@@ -1,5 +1,17 @@
 This is a subpage of the [Game Design](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Game-Design) page.
 
+## Player movement
+
+## UI Behaviour
+
+## In-Game Interactable Items
+
+## Character Attacks and Abilities
+
+### Plague Doctor
+
+### Monkey King
+
 ## Others
 ```
 Detailed descriptions of features would include things such as:
