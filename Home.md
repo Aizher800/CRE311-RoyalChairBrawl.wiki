@@ -10,6 +10,7 @@ Welcome to the CRE311-RoyalChairBrawl wiki!
 * [Naming Standards](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Naming-Standards)
 * [Coding Standards](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Coding-Standards)
 * [Photoshop Export Settings](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Photoshop-Export-Settings)
+* [Maya to Unity Export Checklist](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Maya-to-Unity-Export-Checklist)
 * [Unity Checklist](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Unity-Checklist)
 * [Test Procedures](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Test-Procedures)
 * [Issue Tracking](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Issue-Tracking)
