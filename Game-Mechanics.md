@@ -29,7 +29,7 @@ The player has 100 hp and two lives. Once they lose all hp, they die and wait un
 
 **A** - jump 
 
-**L/R2** - super ability
+**L2 and R2** - super ability
 
 
 ## Player Behaviour
@@ -77,4 +77,4 @@ There are a couple of simple power-ups that will be available:
 ***
 **Contributors:** Aisha, Erin, Hamish & Brock(by technicality)
 
-**Reviewed by:** Aisha - 08/05/2020
+**Reviewed by:** Matt - 08/05/2020
