@@ -52,6 +52,6 @@ Add any other context about the problem here.
 ```
 
 ***
-Contributors: Erin
+**Contributors:** Erin
 
-Reviewed by: Brock - 07/05/2020
+**Reviewed by:** Brock - 07/05/2020
