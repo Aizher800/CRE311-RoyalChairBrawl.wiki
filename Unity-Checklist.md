@@ -5,7 +5,9 @@ In front of that is the 3D platform, three platform variations with one being th
 Placed on the platforms are small 2D planes with a texture depicting a tuft of grass. 
 
 ## Export formats 
-3D models are to be exported as FBX files 
+3D models are to be exported as FBX files
+
+check animation box on export settings when exporting animations. 
 
 
 
