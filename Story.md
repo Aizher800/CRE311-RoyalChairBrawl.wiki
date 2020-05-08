@@ -9,3 +9,8 @@ Play as the only characters we have made so far, as each character has their uni
 Team Smash Chair presents.
 
 ### _ROYAL CHAIR BRAWL!_
+
+***
+**Contributors:** Hamish
+
+**Reviewed by:** Team Smash Chair 07/05/2020 Hamish - 08/05/2020
