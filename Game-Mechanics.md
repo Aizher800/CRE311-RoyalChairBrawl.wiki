@@ -6,6 +6,10 @@ This is a subpage of the [Game Design](https://github.com/Aizher800/CRE311-Royal
 
 ## In-Game Interactable Items
 
+### Chair
+
+### Power-Ups
+
 ## Character Attacks and Abilities
 
 ### Plague Doctor
