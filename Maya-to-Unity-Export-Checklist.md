@@ -1,13 +1,5 @@
-## Things to Consider First
+## Important thing to do First
 
-### Be sure to delete history before exporting.
-On Maya, go to:
-
-1. Edit
-2. Delete by Type
-3. History
-
-![](https://imgur.com/YPZbeSR.png)
 
 ### Change unit from Centimeter to Meter
 
@@ -53,3 +45,17 @@ If there are no animations and just exporting the model, uncheck the animation b
 Lastly, make sure also to uncheck Cameras, Lights and Audio as shown above.
 
 Export the file onto the correct repository. If it belongs to the Art repository, then please place it there. If you haven't joined the Art Repository yet, do so [here](https://artssvn.murdoch.edu.au:443/studentgit/RoyalChairBrawlArt.git).
+
+
+### Pro Tip
+
+### Delete history before exporting.
+On Maya, go to:
+
+1. Edit
+2. Delete by Type
+3. History
+
+![](https://imgur.com/YPZbeSR.png)
+
+Not too important, but it's something worth noting.
