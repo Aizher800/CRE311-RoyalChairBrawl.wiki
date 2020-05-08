@@ -28,35 +28,15 @@ The game items included in
 
 **3D Models:** power-up (x3)...
 
-### Character Mechanics
+### Characters and Mechanics
+Each player controls a unique character. The characters carry a weapon are able to perform light and heavy attacks, with a super ability. Their attacks look and animate differently.
 
-**Scripts:** player movement, player attack, animation...
+For a more detailed description check the [Game Mechanics](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Game-Mechanics) page.
 
-**3D Models:** characters (x2), character weapons (x2)...
+**Scripts:** player movement, player attack, animation, ability cooldown, player health...
 
-**Animations:** 
+**3D Models:** characters (x2), character weapons (x2), rigging...
 
-   - Movement
-     * Idle
-     * Walk
-     * Jump
-   - Attack
-     * Light
-     * Heavy
-     * Super
-     * Dash/Block
-### Player characters (x2)
-   - Design
-     * Concept Art
-     * 3D Modelling
-     * Texturing
-     * Rigging
-   - Animation
-     * Idle
-     * Walk
-     * Jump
-     * Light attack
-     * Heavy attack
-     * Super attack
-     * Dash/Block
+**Animations:** idle L/R (x2), walk L/R (x2), jump L/R (x2), light attack L/R (x2), heavy attack L/R (x2), super ability L/R (x2)...
 
+**Imgs:** character textures (x2), weapon textures (x2)...
