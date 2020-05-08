@@ -77,4 +77,4 @@ There are a couple of simple power-ups that will be available:
 ***
 **Contributors:** Aisha, Erin, Hamish & Brock(by technicality)
 
-**Reviewed by:** Matt - 08/05/2020
+**Reviewed by:** ... - 08/05/2020
