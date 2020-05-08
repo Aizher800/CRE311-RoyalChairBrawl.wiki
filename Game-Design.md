@@ -19,3 +19,8 @@ For a visual representation of the level design, see the [Aesthetics](https://gi
 
 ## Asset List
 A list of all the assets present in the project is available on the subpage [Asset List](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Asset-List).
+
+***
+**Contributors:** Brock & Erin
+
+**Reviewed by:** Hamish - 08/05/2020
