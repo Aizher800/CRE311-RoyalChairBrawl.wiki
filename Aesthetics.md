@@ -30,7 +30,7 @@ The red forest features vibrant red colored trees and grass, white rock platform
 * Appealing for a teenage to young adult audience. In other words, create a fun, action-packed atmosphere for the audience to enjoy. 
 
 ***
-**Contributors:** Aisha & Hamish
+**Contributors:** Aisha & Brock
 
 **Reviewed by:** Aisha - 08/05/2020
 
