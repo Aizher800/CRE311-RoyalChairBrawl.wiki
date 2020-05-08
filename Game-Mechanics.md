@@ -8,11 +8,17 @@ There are two. The primary being, whoever sits in a chair the longest overall wi
 The player has 100 hp and two lives. Once they lose all hp, they die and wait until respawned. They also lose a life. Once all lives are gone, they lose and must wait until the end of the match.
 
 ## Player Movement & Controls
+
 A  - Left
+
 D - Right
+
 Space Bar / W - Jump
+
 Q - Light Attack
+
 E - Heavy Attack
+
 R - Super Attack
 
 ## Player Behaviour
