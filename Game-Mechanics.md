@@ -1,8 +1,8 @@
-This is a subpage of the [Game Design](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Game-Design) page.
+ Super Game Mechanics is a subpage of the [Game Design](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Game-Design) page.
 
 ## Game Conditions
 ### Win
-There are two. The primary being, whoever sits in a chair the longest overall wins. The second being whoever survives until the end of the match.
+There are two. The first being, whoever sits in a chair the longest overall wins. The second being whoever survives until the end of the match.
 
 ### Loss
 The player has 100 hp and two lives. Once they lose all hp, they die and wait until respawned. They also lose a life. Once all lives are gone, they lose and must wait until the end of the match.
@@ -22,14 +22,14 @@ The player has 100 hp and two lives. Once they lose all hp, they die and wait un
 **R  -** Super Ability
 
 ## Player Behaviour
-Each character has their own unique light attack, heavy attack and super ability. Light is -2hp, heavy is -5hp and super is depended on the character's ability as their damage could vary. 
+Each character has a unique light attack, heavy attack and super ability. Light is -2hp, heavy is -5hp and super. Super's damage depends on the character's ability as it could vary. 
 
-Super abilities will have to be filled up slowly every real-time second before the player can use it. 
+Super abilities will fill up slowly every real-time second before the player can use it. 
 
-E.g. The game starts. Players must wait x seconds until the Super Ability can be used. Once available, player may activate it anytime. Once activated, the player must wait for x seconds to use it again.
+E.g. The game starts. Players must wait x seconds until the Super Ability can be used. Once available, the player may activate it anytime. Once activated, the player must wait for x seconds to use it again.
 
 ## UI Behaviour
-Each character will have a health bar shown at the bottom of the screen, helping players indicate the health points which the character has in real-time. The number of lives shown would also be near the health bar. Either a name or an avatar picture of the character will also be shown, to clearly indicate who's health bar it belongs to.
+Each character will have a health bar shown at the bottom of the screen, helping players indicate the health points which the character has in real-time. The number of lives shown would also be near the health bar. Either a name or an avatar picture of the character will also be shown, to indicate who's health bar it belongs to clearly.
 
 ## In-Game Interactable Items
 
@@ -62,5 +62,4 @@ There are a couple of simple power-ups that will be available:
 **Heavy Attack -** Sweeping strike
 
 **Super Ability -** Magic Clone. Summons a clone of Monkey King that charges in the direction Monkey King is facing dealing chain damage. Anyone who makes contact with the clone will receive -3 to -4 HP after which the clone disappears. The clone will also disappear if it runs off the arena.  
-
 
