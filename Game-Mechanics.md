@@ -75,6 +75,6 @@ There are a couple of simple power-ups that will be available:
 **Super Ability -** Magic Clone. Summons a clone of Monkey King that charges in the direction Monkey King is facing dealing chain damage. Anyone who makes contact with the clone will receive -3 to -4 HP after which the clone disappears. The clone will also disappear if it runs off the arena.  
 
 ***
-**Contributors:** Aisha, Erin, Hamish & Brock
+**Contributors:** Aisha, Erin, Hamish & Brock(by technicality)
 
 **Reviewed by:** Aisha - 08/05/2020
