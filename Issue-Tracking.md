@@ -11,13 +11,7 @@ See an example [here](https://github.com/Aizher800/CRE311-RoyalChairBrawl/issues
 1. Once resolved, assign the _Status: Testme_ role, and wait for your solution to be reviewed by another team member.
 1. Close issue.
 
-Possibility to include Design Doc Assignment requirements here;
-```
-•  Any checklists or guides your team needs for asset creation / workflow 
-(for instance colour palette reference, modelling style guide, 
-Maya->Unity export checklist with which options to tick during export process, 
-UI guidelines, etc etc)  
-```
+
 ## Labels
 Labels should be utilised to help with things such as prioritisation of bug fixing. Along with the default labels already available, the following have been added:
 * _Priority: Low_
