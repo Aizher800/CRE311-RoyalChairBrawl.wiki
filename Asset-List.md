@@ -22,7 +22,20 @@ The UI will include the main and pause menu screen, plus any others that are lin
 **Imgs:** menu backgrounds, buttons, game title/banner (if not using text) ...
 
 ### Game Items
+The game items included in 
+
+**Scripts:** player attack, spawn timer, power-up traits (?)...
+
+**3D Models:** power-up (x3)...
+
 ### Character Mechanics
+
+**Scripts:** player movement, player attack, animation...
+
+**3D Models:** characters (x2), character weapons (x2)...
+
+**Animations:** 
+
    - Movement
      * Idle
      * Walk
