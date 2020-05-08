@@ -29,5 +29,6 @@ Placed on the platforms are small 2D planes with a texture depicting a tuft of g
 
 ## Export Formats 
 3D models are to be exported as FBX files.
+be sure to "delete by type, history"
 
 Check the animation box on export settings when exporting animations. 
