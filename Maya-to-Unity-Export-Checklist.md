@@ -11,12 +11,12 @@ On Maya, go to:
 
 ### Change unit from Centimeter to Meter
 
-There is one thing which must be known before we decide to export on Maya. Please consider that once it has been exported, you will most likely find that the object is probably very tiny, almost naked to Unity's eye if you haven't changed the settings properly in Maya.
+There is one thing which must be known before we decide to export on Maya. Please consider that once it has been exported, you will most likely find that the object is probably very tiny, almost naked to Unity's eye if you haven't changed the settings correctly in Maya.
 
-This is what I mean:
+The screenshot below shows what I mean:
 ![](https://i.imgur.com/j6DkGob.png)
 
-The yellow highlight is what normally happens when you export the FBX without changing the unit from centimeter to meter on Maya. On the screenshot, the cube on the left is set in metres. If you are having this issue, go to:
+The yellow highlight is what typically happens when you export the FBX without changing the unit from centimeter to meter on Maya. On the screenshot, the cube on the left is set in metres. If you are having this issue, go to:
 
 1. Windows
 2. Settings/Preferences
@@ -42,17 +42,14 @@ On Maya, go to:
 2. Export All or Export Selection (Export All is everything on the scene, or Export Selection to export things that are currently selected. Make sure you haven't missed any selections.)
 3. Change Files of type to FBX export
 
-
-
 Name the file appropriately, as explained in the [Naming Standards](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Naming-Standards) page.
 
-Save the file as FBX, then put it on the correct repository. If it belongs to the Art repository, then please place it there. If you haven't joined the Art Repository yet, do so [here](https://artssvn.murdoch.edu.au:443/studentgit/RoyalChairBrawlArt.git).
+If there are any animations, export the rig instead of the model. This helps cut down the file size. Then check the animation box, as shown below.
 
-recommended to delete history, go edit, delete by type, history. 
+If there are no animations and just exporting the model, uncheck the animation box.
 
+![](https://imgur.com/f1iNWeA.png)
 
+Lastly, make sure also to uncheck Cameras, Lights and Audio as shown above.
 
-## Export Formats 
-
-
-Check the animation box on export settings when exporting animations. when exporting animations export just the rig.  
+Export the file onto the correct repository. If it belongs to the Art repository, then please place it there. If you haven't joined the Art Repository yet, do so [here](https://artssvn.murdoch.edu.au:443/studentgit/RoyalChairBrawlArt.git).
