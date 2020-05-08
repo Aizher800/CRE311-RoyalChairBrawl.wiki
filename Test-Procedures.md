@@ -55,3 +55,8 @@ These are some aspects of the game you can take into account when writing notes 
 * Player's likes & dislikes
 
 Inspo from [here](https://imgur.com/a/ALwuy).
+
+***
+**Contributors:** Erin
+
+**Reviewed by:** Matt - 08/05/2020
