@@ -66,7 +66,7 @@ Add to this list when creating new abbreviations, so that others can follow suit
 ***
 **Contributors:** Erin
 
-**Content Contributers:** Aisha, Erin & Matt
+**Content Contributors:** Aisha, Erin & Matt
 
 **Reviewed by:** Matt - 08/05/2020
 
