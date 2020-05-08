@@ -1,6 +1,16 @@
 This is a subpage of the [Game Design](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Game-Design) page.
 
-## Player movement
+## Game Conditions
+### Win
+There are two. The primary being, whoever sits in a chair the longest overall wins. The second being whoever survives until the end of the match.
+
+### Loss
+The player has 100 hp and two lives. Once they lose all hp, they die and wait until respawned. They also lose a life. Once all lives are gone, they lose and must wait until the end of the match.
+
+## Player Movement
+
+## Player Behaviour
+Each character has their own unique light, heavy and super attack. Light is -2hp, heavy is -5hp and super is -10hp. There are a couple of simple power-ups available (eg. speed boost).
 
 ## UI Behaviour
 
