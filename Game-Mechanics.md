@@ -21,15 +21,15 @@ The player has 100 hp and two lives. Once they lose all hp, they die and wait un
  
 **R  -** Super Ability
 ### Controller
-**Left toggle** - Movement
+**Left Toggle** - Movement
 
-**x** - light attack
+**X** - Light Attack
 
-**y** - heavy attack
+**Y** - Heavy Attack
 
-**A** - jump 
+**A** - Jump 
 
-**L2 and R2** - super ability
+**LT & RT ** - Super Ability
 
 
 ## Player Behaviour
