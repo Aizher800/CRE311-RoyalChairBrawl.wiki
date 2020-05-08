@@ -6,6 +6,10 @@
 ## Dos and Don'ts
 See the separate page for this [here](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Dos-and-Don'ts).
 
+## Game Mechanics
+See the separate page for this [here](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Game-Mechanics).
+
+
 ## Game Conditions
 ### Win
 There are two. The primary being, whoever sits in a chair the longest overall wins. The second being whoever survives until the end of the match.
