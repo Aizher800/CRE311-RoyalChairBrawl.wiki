@@ -54,4 +54,4 @@ The unique characters have individual animations and design.
 
 **Summary Contributors:** Team Smash Chair
 
-**Reviewed by:** Matt - 08/05/2020
+**Reviewed by:** Brock & Matt - 08/05/2020
