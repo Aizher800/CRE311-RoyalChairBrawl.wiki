@@ -37,3 +37,8 @@ Placed sporadically on the platforms are small 2D planes with a texture depictin
 **3D models** are to be exported from MAYA as FBX files. Be sure to "delete by type, history".
 
 With **animations**, just export the rig and check the animation box on export settings.
+
+***
+**Contributors:** Brock & Erin
+
+**Reviewed by:** Matt - 08/05/2020
