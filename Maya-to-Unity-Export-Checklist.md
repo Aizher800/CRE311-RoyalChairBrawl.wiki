@@ -5,7 +5,7 @@ There is one thing which must be known before we decide to export. Please consid
 This is what I mean:
 ![](https://i.imgur.com/j6DkGob.png)
 
-The yellow highlight is what normally happens when you export the FBX without changing the unit from centimeter to meter. On the screenshot, the cube on the left is set in metres. If you are having this issue, go to:
+The yellow highlight is what normally happens when you export the FBX without changing the unit from centimeter to meter on Maya. On the screenshot, the cube on the left is set in metres. If you are having this issue, go to:
 
 1. Windows
 2. Settings/Preferences
