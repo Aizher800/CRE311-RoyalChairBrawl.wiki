@@ -64,3 +64,8 @@ Not too important, but it's worth doing as it reduces some lag, due to deleting 
 ### Combine your model into one object.
 If your model is composed of multiple objects, it is best to combine them into one before exporting (idk, use your better judgement).
 Make sure what your exporting is just the one object.
+
+***
+**Contributors:** Aisha & Brock
+
+**Reviewed by:** Brock - 08/05/2020
