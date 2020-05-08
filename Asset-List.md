@@ -5,6 +5,8 @@ We aim to have assets for the following elements of the project.
 
 ## Asset Breakdown
 This section includes a breakdown of the project elements identified in the summary above. Please add to the lists as necessary.
+
+To see how these assets will interact, see the [Game Design](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Game-Design) page.
 ### HUD
 The HUD display will need a health bar and lives left indicator. 
 
@@ -45,4 +47,3 @@ The UI will include the main and pause menu screen, plus any others that are lin
      * Super attack
      * Dash/Block
 
-To see how these assets will interact, see the [Game Design](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Game-Design) page.
