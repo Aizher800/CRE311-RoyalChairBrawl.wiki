@@ -27,6 +27,8 @@ The player has 100 hp and two lives. Once they lose all hp, they die and wait un
 
 **y** - heavy attack
 
+**A** - jump 
+
 **triggers** - super ability
 
 
