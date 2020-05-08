@@ -35,6 +35,11 @@ Add to this list when creating new abbreviations, so that others can follow suit
 
 **weap_** = weapon models
 
+**weap_** = weapon models
+
+**map_** = scenes/levels
+
+**ent_** = any non-player controlled ai that isn't a character
 ...
 
 
