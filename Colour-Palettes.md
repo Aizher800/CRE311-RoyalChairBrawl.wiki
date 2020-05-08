@@ -1,4 +1,4 @@
-Here are the colour palettes that are currently being used for are characters and environment.
+Here are the colour palettes that are currently being used for the characters and the environment.
 Unfortunately, we currently only have the colour palettes for are arena environment and for one of our characters.
 
 ## Red Forest (Akai Forest) ##
