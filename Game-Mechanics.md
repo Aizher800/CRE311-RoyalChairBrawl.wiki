@@ -9,20 +9,20 @@ The player has 100 hp and two lives. Once they lose all hp, they die and wait un
 
 ## Player Movement & Controls
 
-A  - Left
+**A  -** Left
 
-D - Right
+**D  -** Right
 
-Space Bar / W - Jump
+**Space Bar / W  -**  Jump
 
-Q - Light Attack
+**Q  -** Light Attack
 
-E - Heavy Attack
-
-R - Super Attack
+**E  -** Heavy Attack
+ 
+**R  -** Super Ability
 
 ## Player Behaviour
-Each character has their own unique light, heavy and super attack. Light is -2hp, heavy is -5hp and super is -10hp. 
+Each character has their own unique light attack, heavy attack and super ability. Light is -2hp, heavy is -5hp and super is depended on the character's ability as their damage could vary. 
 
 ## UI Behaviour
 Each character will have a health bar shown at the bottom of the screen, helping players indicate the health points which the character has in real-time. The number of lives shown would also be near the health bar. Either a name or an avatar picture of the character will also be shown, to clearly indicate who's health bar it belongs to.
@@ -43,27 +43,22 @@ There are a couple of simple power-ups that will be available:
 
 ### Plague Doctor
 
-**Light Attack - Fast strike fencing style**
+**Light Attack -** Fast strike fencing style
 
-**Heavy Attack - Overhead strike like a hammer**
+**Heavy Attack -** Overhead strike like a hammer
 
-**Super Attack - Swing charge attack like a golf club**
+**Super Ability -** Plague Cloud
 
-#### Plague Doctor Abilities:
-  - Plague Cloud
-  - Stun Spices
+
 
 ### Monkey King
 
-**Light Attack - Fast stabbing strike**
+**Light Attack -** Fast stabbing strike
 
-**Heavy Attack - Sweeping strike**
+**Heavy Attack -** Sweeping strike
 
-**Super Attack - Overhead charge attack**
+**Super Ability -** Magic Clone
 
-#### Monkey King Abilities:
-  - Magic Clone 
-  - Stun Storm
 
 ## Others
 ```
