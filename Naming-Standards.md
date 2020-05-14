@@ -39,7 +39,7 @@ Add to this list when creating new abbreviations, so that others can follow suit
 
 **ent_** = any non-player controlled ai that isn't a character
 
-**mat_ **= material
+**mat_**= material
 
 **pref_** = prefab
 
