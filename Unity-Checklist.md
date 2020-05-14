@@ -1,3 +1,5 @@
+We are using **Unity version 2019.3.5** for our project.
+
 ## File Organisation
 The following files should always be in your working copy of the project. They should not be renamed without consulting the tech lead.
 * Scripts - all .cs files
