@@ -31,17 +31,19 @@ Add to this list when creating new abbreviations, so that others can follow suit
 
 **char_** = character models
 
-**prop_** = props
-
-**wep_** = weapon models
-
-**map_** = scenes/level names
-
 **ent_** = any non-player controlled ai that isn't a character
+
+**img_** = image
 
 **mat_**= material
 
+**map_** = scenes/level names
+
 **pref_** = prefab
+
+**prop_** = props
+
+**wep_** = weapon models
 
 ...
 
