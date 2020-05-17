@@ -1,6 +1,4 @@
 ## Pre-Test Checklist
-I'm assuming we're using the think-aloud protocol, a script and screen sharing for playtesters. I'll update this as we get closer - Erin.
-
 1. Read the playtest rules.
 2. Ensure the participant/playtester has understood and signed the consent form.
 3. Set up screen-share & make sure both yourself and the participant can use it effectively.
@@ -9,17 +7,32 @@ I'm assuming we're using the think-aloud protocol, a script and screen sharing f
 
 Once testing is complete, see [Issue Tracking](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Issue-Tracking) for how to submit bugs.
 
-## Playtest Rules
-### For dev
+## Note-taking Guide
+These are some aspects of the game you can take into account when writing notes during the playtest:
+* UI
+* Gameplay balance
+* Any loopholes or feature abuse
+* Length of the game
+* Player engagement
+* Player's likes & dislikes
+
+Inspo from [here](https://imgur.com/a/ALwuy).
+
+
+***
+## Think Aloud-Protocol Testing
+
+N.B. We are not using this method of testing and instead are using the Questionnaire method.
+
+### Playtest Rules
+
 1. You must have a signed consent form/written consent from the participant before starting the playtest.
 2. Stick to the script provided to keep the process controlled & reliable.
 3. Remind the participant to speak out loud if they fall silent for a couple of minutes.
 4. Do not interrupt them in a train of thought or problem-solving.
 5. Avoid leading questions.
 
-### For participant
-
-## Script
+### Script
 
 > Welcome, and thank you for offering to participate.
 >
@@ -45,16 +58,7 @@ Tell them to **start the application**.
 Script inspo from: 
 [Fullerton, Swain, & Hoffman](https://flylib.com/books/en/2.489.1.63/1/), [Gibson](http://www-personal.umich.edu/~bazald/b/eecs-494/projects/3/Ledbetter%20Playtest%20Script.pdf), [Nevarez](http://dnevarez.blogspot.com/2013/10/writing-playtest-script.html), [Spring](https://github.blairmacintyre.me/site-archive/cs4455f13/files/2013/08/Playtesting.pdf).
 
-## Note-taking Guide
-These are some aspects of the game you can take into account when writing notes during the playtest:
-* UI
-* Gameplay balance
-* Any loopholes or feature abuse
-* Length of the game
-* Player engagement
-* Player's likes & dislikes
 
-Inspo from [here](https://imgur.com/a/ALwuy).
 
 ***
 **Contributors:** Erin
