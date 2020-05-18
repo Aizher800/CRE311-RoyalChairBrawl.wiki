@@ -9,9 +9,9 @@
 
 Once testing is complete, ask the Test lead (Erin) to post the results. See [Issue Tracking](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Issue-Tracking) for how to submit bugs.
 
-### Playtest Rules
+## Playtest Rules
 
-1. You must have a signed consent form/written consent from the participant before starting the playtest. If they are a student in our CRE311 unit, they don't need to do this.
+1. You must have a signed consent form/written consent from the participant before starting the playtest (available on discord/LMS). If they are a student in our CRE311 unit, they don't need to do this.
 2. While setting a participant up for the playtest, do not give away any details of the game. There is a brief summary in the questionnaire that will suffice. This will keep the results controlled and reliable.
 3. Do not interrupt them during the playtest as they may be in a train of thought or problem-solving.
 
