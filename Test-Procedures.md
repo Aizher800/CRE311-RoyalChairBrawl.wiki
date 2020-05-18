@@ -16,11 +16,12 @@ Once testing is complete, ask the Test lead (Erin) to post the results. See [Iss
 3. Do not interrupt them during the playtest as they may be in a train of thought or problem-solving.
 
 ***
-## Think Aloud-Protocol Testing
+***
+# Think Aloud-Protocol Testing
 
 N.B. We are **not using** this method of testing and instead are using the **Questionnaire method**.
 
-### Pre-Test Checklist
+## Pre-Test Checklist
 1. Read the playtest rules.
 2. Ensure the participant/playtester has understood and signed the consent form.
 3. Set up screen-share & make sure both yourself and the participant can use it effectively.
@@ -29,7 +30,7 @@ N.B. We are **not using** this method of testing and instead are using the **Que
 
 Once testing is complete, see [Issue Tracking](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Issue-Tracking) for how to submit bugs.
 
-### Playtest Rules
+## Playtest Rules
 
 1. You must have a signed consent form/written consent from the participant before starting the playtest.
 2. Stick to the script provided to keep the process controlled & reliable.
@@ -37,7 +38,7 @@ Once testing is complete, see [Issue Tracking](https://github.com/Aizher800/CRE3
 4. Do not interrupt them in a train of thought or problem-solving.
 5. Avoid leading questions.
 
-### Script
+## Script
 
 > Welcome, and thank you for offering to participate.
 >
@@ -63,7 +64,7 @@ Tell them to **start the application**.
 Script inspo from: 
 [Fullerton, Swain, & Hoffman](https://flylib.com/books/en/2.489.1.63/1/), [Gibson](http://www-personal.umich.edu/~bazald/b/eecs-494/projects/3/Ledbetter%20Playtest%20Script.pdf), [Nevarez](http://dnevarez.blogspot.com/2013/10/writing-playtest-script.html), [Spring](https://github.blairmacintyre.me/site-archive/cs4455f13/files/2013/08/Playtesting.pdf).
 
-### Note-taking Guide
+## Note-taking Guide
 These are some aspects of the game you can take into account when writing notes during the playtest:
 * UI
 * Gameplay balance
