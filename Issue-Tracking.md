@@ -1,4 +1,5 @@
 ## Checklist
+Use the Issues tab on our Github while in a browser for the following guide.
 ### Submission
 1. Ensure you followed the correct [Test Procedures](https://github.com/Aizher800/CRE311-RoyalChairBrawl/wiki/Test-Procedures) for playtesting.
 1. Use the template provided.
