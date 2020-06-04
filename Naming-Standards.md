@@ -45,6 +45,8 @@ Add to this list when creating new abbreviations, so that others can follow suit
 
 **wep_** = weapon models
 
+**env_** = environment (terrain)
+
 ...
 
 
