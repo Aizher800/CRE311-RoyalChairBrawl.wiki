@@ -70,6 +70,8 @@ Add to this list when creating new abbreviations, so that others can follow suit
 
 **SLS** = Save Load System
 
+**MS** = Movement System
+
 ...
 ***
 **Contributors:** Erin
