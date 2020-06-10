@@ -2,7 +2,7 @@ Game Mechanics is a subpage of the [Game Design](https://github.com/Aizher800/CR
 
 ## Game Conditions
 ### Win
-There are two. The first being, whoever sits in a chair the longest overall wins. The second being whoever survives until the end of the match.
+There are two. The first being, whoever sits in a chair the longest overall wins. The second being whoever survives until the end of the match. On winning, the camera will zoom in/focus on the player with the highest score. Their character will do a victory emote and a menu will appear with the buttons 'Return to Main Menu' and 'Play Again'.
 
 ### Loss
 The player has 100 hp and two lives. Once they lose all hp, they die and wait until respawned. They also lose a life. Once all lives are gone, they lose and must wait until the end of the match.
@@ -45,7 +45,11 @@ Each character will have a health bar shown at the bottom of the screen, helping
 ## In-Game Interactable Items
 
 ### Chair
-The chair can be used as an interactable to throw players on the seat off of it, and possibly using it as a throwable item to deal some damage onto players.
+By sitting on a chair, players increase their score. It does not despawn in the level. Aside from being a point grab, it can also be used as a melee or projectile weapon against other players. On impact with another player, it deals damage before settling where it lands. If a player is hit, while equipped with the chair, they drop it.
+
+Once it falls on the ground, a **cooldown** of 2 seconds begins. During that cooldown, the chair can not be picked up for use as a weapon. It can however, still be sat on for points. After the cooldown is over, it can be used as a weapon again.
+
+While the chair is equipped, the character unequips their default weapon and vice versa when losing the chair.
 
 ### Power-Ups 
 There are a couple of simple power-ups that will be available:
